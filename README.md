@@ -91,6 +91,7 @@ Text-to-video generation has advanced rapidly, but existing methods typically ou
 - [x] Release the initial codebase.
 - [x] Release the project page.
 - [x] Release the arXiv paper.
+- [x] Release a low-resolution version of LayerT2V ([Google Drive](https://drive.google.com/file/d/1JOSKAGxpgmYeTxG31AgB29MSPjuUHZGJ/view?usp=drive_link)).
 - [ ] Release pretrained LayerT2V checkpoints.
 - [x] Release VidLayer dataset resources.
 - [ ] Add detailed evaluation scripts and instructions.
@@ -121,7 +122,7 @@ pip install -r requirements_training.txt
 
 LayerT2V builds on Wan2.1 video generation components. Prepare the required Wan2.1 base checkpoint locally and pass its path through `--model_path`.
 
-The VidLayer dataset is available on [Hugging Face](https://huggingface.co/datasets/kr-cen/VidLayer). Pretrained LayerT2V checkpoints will be added after release preparation is complete.
+The VidLayer dataset is available on [Hugging Face](https://huggingface.co/datasets/kr-cen/VidLayer). A low-resolution LayerT2V checkpoint is available on [Google Drive](https://drive.google.com/file/d/1JOSKAGxpgmYeTxG31AgB29MSPjuUHZGJ/view?usp=drive_link). More pretrained checkpoints will be added after release preparation is complete.
 
 ---
 
